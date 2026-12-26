@@ -1,0 +1,7 @@
+__pycache__/
+*.npz
+*.log
+*.gcode
+*.3mf
+r_*.png
+slice_cfg/
